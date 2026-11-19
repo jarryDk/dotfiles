@@ -54,7 +54,7 @@ export VERSION_QUARKUS=3.40.1.2
 # https://www.sonarsource.com/products/sonarqube/downloads/success-download-community-edition/
 export VERSION_SONARQUBE=26.11.0.134175
 # https://files.minecraftforge.net/net/minecraftforge/forge/
-export VERSION_MINECRAFT_FORGE_SERVER="26.2-65.1.1"
+export VERSION_MINECRAFT_FORGE_SERVER="26.3-66.1.9"
 # https://github.com/podman-desktop/podman-desktop/releases
 export VERSION_PODMAN_DESKTOP=1.30.7
 # https://groovy.apache.org/download.html
