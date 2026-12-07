@@ -9,7 +9,7 @@ export VERSION_ECLIPSE=2026-09-R
 # https://netbeans.apache.org/front/main/download/
 export VERSION_NETBEANS=32
 # https://maven.apache.org/download.cgi
-export VERSION_MAVEN=3.10.1
+export VERSION_MAVEN=3.10.2
 # https://github.com/apache/maven-mvnd/releases
 export VERSION_MVND=1.0.6
 # https://ant.apache.org/bindownload.cgi
@@ -17,9 +17,9 @@ export VERSION_ANT=1.10.18
 # https://jmeter.apache.org/download_jmeter.cgi
 export VERSION_JMETER=5.6.3
 # https://gradle.org/releases/
-export VERSION_GRADLE=9.9.1
+export VERSION_GRADLE=9.9.3
 # https://github.com/okd-project/okd/releases
-export VERSION_OKD=5.0.0-okd-scos.7
+export VERSION_OKD=5.0.0-okd-scos.9
 # https://github.com/crc-org/crc/releases
 export VERSION_CRC=2.65.0-5.0.0
 # https://github.com/graalvm/graalvm-ce-builds/releases/
@@ -30,7 +30,7 @@ export VERSION_GRAALVM_COMMUNITY_JAVA_BUILD=10.1
 export VERSION_KAFKA=4.4.0
 export VERSION_KAFKA_SCALA=2.13
 # https://github.com/jbangdev/jbang/releases
-export VERSION_JBANG=0.143.0
+export VERSION_JBANG=0.144.0
 # https://github.com/hashicorp/envconsul/releases
 export VERSION_HASHICORP_ENVCONSUL=0.14.1
 # https://github.com/hashicorp/consul-template/releases
@@ -40,7 +40,7 @@ export VERSION_STERN=1.35.0
 # https://prometheus.io/download/
 export VERSION_PROMETHUES=3.16.0
 # https://istio.io/latest/docs/setup/additional-setup/download-istio-release/
-export VERSION_ISTIO=1.32.0
+export VERSION_ISTIO=1.32.1
 # https://github.com/kcctl/kcctl/releases
 export VERSION_KCCTL=1.0.0.CR5
 # https://github.com/Konloch/bytecode-viewer/releases
@@ -48,17 +48,17 @@ export VERSION_BYTECODE_VIEWER=2.13.2
 # https://www.keycloak.org/downloads
 export VERSION_KEYCLOAK=26.8.2
 # https://www.wildfly.org/downloads/
-export VERSION_WILDFLY=42.0.0.Final
+export VERSION_WILDFLY=42.0.1.Final
 # https://github.com/quarkusio/quarkus/releases
-export VERSION_QUARKUS=3.40.1.2
+export VERSION_QUARKUS=4.0.1
 # https://www.sonarsource.com/products/sonarqube/downloads/success-download-community-edition/
-export VERSION_SONARQUBE=26.11.0.134175
+export VERSION_SONARQUBE=26.12.0.136340
 # https://files.minecraftforge.net/net/minecraftforge/forge/
 export VERSION_MINECRAFT_FORGE_SERVER="26.3-66.1.9"
 # https://github.com/podman-desktop/podman-desktop/releases
-export VERSION_PODMAN_DESKTOP=1.30.7
+export VERSION_PODMAN_DESKTOP=1.31.0
 # https://groovy.apache.org/download.html
-export VERSION_GROOVY=6.0.0
+export VERSION_GROOVY=6.0.1
 
 # GraalVM Community
 export GRAALVM_HOME=/opt/graalvm/graalvm-community-openjdk-$VERSION_GRAALVM_COMMUNITY_JAVA+$VERSION_GRAALVM_COMMUNITY_JAVA_BUILD
@@ -71,9 +71,9 @@ export KAFKA_HOME="$KAFKA_INSTALL_DIR/kafka_"$VERSION_KAFKA_SCALA"-$VERSION_KAFK
 export JAVA_FOLDER="/opt/java"
 
 # https://github.com/adoptium/temurin8-binaries
-export VERSION_JAVA_8="jdk8u512-b09"
+export VERSION_JAVA_8="jdk8u514-b01"
 # https://github.com/adoptium/temurin11-binaries
-export VERSION_JAVA_11="jdk-11.0.33+10"
+export VERSION_JAVA_11="jdk-11.0.33.1+1"
 # https://github.com/adoptium/temurin17-binaries
 export VERSION_JAVA_17="jdk-17.0.21.1+2"
 # https://github.com/adoptium/temurin21-binaries
